@@ -988,8 +988,8 @@
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-90915.html           
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
@@ -1062,7 +1062,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -1136,7 +1136,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -1211,7 +1211,7 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html         
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
@@ -1289,7 +1289,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -1350,7 +1350,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -1379,7 +1380,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107364      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -1396,6 +1396,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -1458,7 +1459,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -1471,6 +1472,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-107364            
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
 │                       ├ [18]  ╭ VulnerabilityID : CVE-2026-107708 
@@ -1516,7 +1519,6 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
@@ -1596,7 +1598,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -1631,7 +1633,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -1660,7 +1663,6 @@
 │                       │       │                           ╰ V3Score : 6.7 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107884      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -1677,6 +1679,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -1739,7 +1742,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -1753,6 +1756,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
 │                       ├ [20]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
@@ -1761,7 +1766,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -1789,7 +1795,6 @@
 │                       │       │                           ╰ V3Score : 4.2 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-111423      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -1806,6 +1811,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -1868,7 +1874,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -1882,6 +1888,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
 │                       ├ [21]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
@@ -1890,7 +1898,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -1936,6 +1945,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -1956,6 +1970,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -1999,15 +2014,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112314.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112314              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:30.767Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:28.117Z 
 │                       ├ [22]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2015,7 +2031,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2061,6 +2078,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2081,6 +2103,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2124,15 +2147,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112315.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112315              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.46Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:29.907Z 
 │                       ├ [23]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2140,7 +2164,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2185,6 +2210,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2205,6 +2235,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2248,15 +2279,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112316.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112316              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.773Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.207Z 
 │                       ├ [24]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2264,7 +2296,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2310,6 +2343,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2330,6 +2368,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2373,15 +2412,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112317.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112317              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.04Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.503Z 
 │                       ├ [25]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2389,7 +2429,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2436,6 +2477,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2456,6 +2502,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2499,15 +2546,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112318.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112318              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.793Z 
 │                       ├ [26]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2515,7 +2563,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2562,6 +2611,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2582,6 +2636,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2625,15 +2680,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112319.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112319              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.553Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.083Z 
 │                       ├ [27]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2641,7 +2697,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2689,6 +2746,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -2709,6 +2771,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -2752,15 +2815,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112320.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112320              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.38Z 
 │                       ├ [28]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2768,7 +2832,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -2826,6 +2891,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -2865,6 +2940,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -2952,7 +3029,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -2964,11 +3041,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112321            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.1Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.673Z 
 │                       ├ [29]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -2976,7 +3055,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3035,6 +3115,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -3074,6 +3164,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -3161,7 +3253,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -3173,11 +3265,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112322            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.363Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32Z 
 │                       ├ [30]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -3185,7 +3279,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3246,6 +3341,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -3285,6 +3390,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -3372,7 +3479,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -3384,11 +3491,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112323            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.623Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32.3Z 
 │                       ├ [31]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -3396,7 +3505,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3425,7 +3535,6 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-118380      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -3442,6 +3551,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -3504,7 +3614,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -3518,6 +3628,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
 │                       ├ [32]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
@@ -3526,7 +3638,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3586,6 +3699,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -3625,6 +3748,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -3712,7 +3837,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -3724,11 +3849,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119079            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.88Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:34.13Z 
 │                       ├ [33]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
@@ -3736,7 +3863,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3766,7 +3894,6 @@
 │                       │       │                           ╰ V3Score : 8.1 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71199       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -3783,6 +3910,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -3845,7 +3973,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -3859,6 +3987,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
 │                       ├ [34]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
@@ -3867,7 +3997,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : c8e57420bd2102df 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -3896,7 +4027,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71200       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -3913,6 +4043,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -3975,7 +4106,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -3988,6 +4119,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-71200             
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
 │                       ├ [35]  ╭ VulnerabilityID : CVE-2026-102010 
@@ -4057,8 +4190,8 @@
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-90915.html           
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
@@ -4131,7 +4264,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -4205,7 +4338,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -4280,7 +4413,7 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html         
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
@@ -4358,7 +4491,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -5122,9 +5255,10 @@
 │                       │       │                           ╰ V3Score : 5.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:92323            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:98478            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102633      
+│                       │       │                  https://bugzilla.redhat.com/2517901                         
+│                       │       │                  https://bugzilla.redhat.com/2538967                         
 │                       │       │                  https://bugzilla.redhat.com/2543288                         
 │                       │       │                  https://bugzilla.redhat.com/2547476                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2517901         
@@ -5143,7 +5277,7 @@
 │                       │       │                  4                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9399
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-92323.html         
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98478.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98478               
 │                       │       │                                                                              
@@ -5236,8 +5370,8 @@
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-90915.html           
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
@@ -5310,7 +5444,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -5384,7 +5518,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -5459,7 +5593,7 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html         
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
@@ -5537,7 +5671,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -5623,8 +5757,10 @@
 │                       │       ├ CweIDs                 
 │                       │       │                  ──────
 │                       │       │                  CWE-59
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                           │           H/A:L 
 │                       │       │                           ╰ V3Score : 5.3 
@@ -5634,17 +5770,24 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109206           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109207           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109208           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109517           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-86469       
+│                       │       │                  https://bugzilla.redhat.com/2473839                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2473839         
+│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-109206.html        
 │                       │       │                  https://gitlab.gnome.org/GNOME/glib/-/blob/main/gio/glocalfi
 │                       │       │                  leoutputstream.c                                            
 │                       │       │                  https://gitlab.gnome.org/GNOME/glib/-/work_items/4044       
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-86469.html            
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-109207.html       
 │                       │       │                                                                              
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-86469             
 │                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86469             
 │                       │       ├ PublishedDate   : 2026-09-07T16:17:30.713Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:34.91Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:41.05Z 
 │                       ├ [58]  ╭ VulnerabilityID : CVE-2026-86469 
 │                       │       ├ PkgID           : libglib2.0-data@2.90.0-1 
 │                       │       ├ PkgName         : libglib2.0-data 
@@ -5677,8 +5820,10 @@
 │                       │       ├ CweIDs                 
 │                       │       │                  ──────
 │                       │       │                  CWE-59
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                           │           H/A:L 
 │                       │       │                           ╰ V3Score : 5.3 
@@ -5688,17 +5833,24 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109206           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109207           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109208           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109517           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-86469       
+│                       │       │                  https://bugzilla.redhat.com/2473839                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2473839         
+│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-109206.html        
 │                       │       │                  https://gitlab.gnome.org/GNOME/glib/-/blob/main/gio/glocalfi
 │                       │       │                  leoutputstream.c                                            
 │                       │       │                  https://gitlab.gnome.org/GNOME/glib/-/work_items/4044       
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-86469.html            
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-109207.html       
 │                       │       │                                                                              
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-86469             
 │                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86469             
 │                       │       ├ PublishedDate   : 2026-09-07T16:17:30.713Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:34.91Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:41.05Z 
 │                       ├ [59]  ╭ VulnerabilityID : CVE-2026-67693 
 │                       │       ├ PkgID           : libgnutls30t64@3.8.13-1ubuntu1 
 │                       │       ├ PkgName         : libgnutls30t64 
@@ -5987,7 +6139,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6016,7 +6169,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107364      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -6033,6 +6185,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -6095,7 +6248,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -6108,6 +6261,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-107364            
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
 │                       ├ [65]  ╭ VulnerabilityID : CVE-2026-107708 
@@ -6153,7 +6308,6 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
@@ -6233,7 +6387,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -6268,7 +6422,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6297,7 +6452,6 @@
 │                       │       │                           ╰ V3Score : 6.7 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107884      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -6314,6 +6468,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -6376,7 +6531,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -6390,6 +6545,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
 │                       ├ [67]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
@@ -6398,7 +6555,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6426,7 +6584,6 @@
 │                       │       │                           ╰ V3Score : 4.2 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-111423      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -6443,6 +6600,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -6505,7 +6663,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -6519,6 +6677,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
 │                       ├ [68]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
@@ -6527,7 +6687,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6573,6 +6734,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -6593,6 +6759,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -6636,15 +6803,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112314.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112314              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:30.767Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:28.117Z 
 │                       ├ [69]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -6652,7 +6820,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6698,6 +6867,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -6718,6 +6892,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -6761,15 +6936,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112315.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112315              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.46Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:29.907Z 
 │                       ├ [70]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -6777,7 +6953,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6822,6 +6999,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -6842,6 +7024,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -6885,15 +7068,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112316.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112316              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.773Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.207Z 
 │                       ├ [71]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -6901,7 +7085,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -6947,6 +7132,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -6967,6 +7157,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -7010,15 +7201,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112317.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112317              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.04Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.503Z 
 │                       ├ [72]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7026,7 +7218,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7073,6 +7266,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -7093,6 +7291,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -7136,15 +7335,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112318.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112318              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.793Z 
 │                       ├ [73]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7152,7 +7352,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7199,6 +7400,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -7219,6 +7425,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -7262,15 +7469,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112319.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112319              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.553Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.083Z 
 │                       ├ [74]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7278,7 +7486,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7326,6 +7535,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -7346,6 +7560,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -7389,15 +7604,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112320.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112320              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.38Z 
 │                       ├ [75]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7405,7 +7621,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7463,6 +7680,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -7502,6 +7729,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -7589,7 +7818,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -7601,11 +7830,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112321            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.1Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.673Z 
 │                       ├ [76]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7613,7 +7844,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7672,6 +7904,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -7711,6 +7953,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -7798,7 +8042,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -7810,11 +8054,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112322            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.363Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32Z 
 │                       ├ [77]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -7822,7 +8068,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -7883,6 +8130,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -7922,6 +8179,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -8009,7 +8268,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -8021,11 +8280,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112323            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.623Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32.3Z 
 │                       ├ [78]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -8033,7 +8294,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8062,7 +8324,6 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-118380      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -8079,6 +8340,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -8141,7 +8403,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -8155,6 +8417,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
 │                       ├ [79]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
@@ -8163,7 +8427,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8223,6 +8488,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -8262,6 +8537,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -8349,7 +8626,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -8361,11 +8638,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119079            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.88Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:34.13Z 
 │                       ├ [80]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
@@ -8373,7 +8652,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8403,7 +8683,6 @@
 │                       │       │                           ╰ V3Score : 8.1 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71199       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -8420,6 +8699,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -8482,7 +8762,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -8496,6 +8776,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
 │                       ├ [81]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
@@ -8504,7 +8786,8 @@
 │                       │       │                  │       =amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b974929e5bd3300f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8533,7 +8816,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71200       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -8550,6 +8832,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -8612,7 +8895,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -8626,6 +8909,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
 │                       ├ [82]  ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
@@ -8634,7 +8919,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8663,7 +8949,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107364      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -8680,6 +8965,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -8742,7 +9028,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -8755,6 +9041,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-107364            
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
 │                       ├ [83]  ╭ VulnerabilityID : CVE-2026-107708 
@@ -8800,7 +9088,6 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
@@ -8880,7 +9167,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -8915,7 +9202,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -8944,7 +9232,6 @@
 │                       │       │                           ╰ V3Score : 6.7 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107884      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -8961,6 +9248,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -9023,7 +9311,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -9037,6 +9325,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
 │                       ├ [85]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
@@ -9045,7 +9335,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9073,7 +9364,6 @@
 │                       │       │                           ╰ V3Score : 4.2 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-111423      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -9090,6 +9380,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -9152,7 +9443,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -9166,6 +9457,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
 │                       ├ [86]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
@@ -9174,7 +9467,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9220,6 +9514,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9240,6 +9539,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9283,15 +9583,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112314.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112314              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:30.767Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:28.117Z 
 │                       ├ [87]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9299,7 +9600,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9345,6 +9647,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9365,6 +9672,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9408,15 +9716,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112315.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112315              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.46Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:29.907Z 
 │                       ├ [88]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9424,7 +9733,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9469,6 +9779,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9489,6 +9804,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9532,15 +9848,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112316.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112316              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.773Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.207Z 
 │                       ├ [89]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9548,7 +9865,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9594,6 +9912,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9614,6 +9937,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9657,15 +9981,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112317.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112317              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.04Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.503Z 
 │                       ├ [90]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9673,7 +9998,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9720,6 +10046,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9740,6 +10071,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9783,15 +10115,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112318.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112318              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.793Z 
 │                       ├ [91]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9799,7 +10132,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9846,6 +10180,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9866,6 +10205,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -9909,15 +10249,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112319.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112319              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.553Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.083Z 
 │                       ├ [92]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -9925,7 +10266,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -9973,6 +10315,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -9993,6 +10340,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -10036,15 +10384,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112320.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112320              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.38Z 
 │                       ├ [93]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -10052,7 +10401,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -10110,6 +10460,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -10149,6 +10509,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -10236,7 +10598,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -10248,11 +10610,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112321            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.1Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.673Z 
 │                       ├ [94]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -10260,7 +10624,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -10319,6 +10684,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -10358,6 +10733,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -10445,7 +10822,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -10457,11 +10834,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112322            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.363Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32Z 
 │                       ├ [95]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -10469,7 +10848,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -10530,6 +10910,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -10569,6 +10959,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -10656,7 +11048,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -10668,11 +11060,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112323            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.623Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32.3Z 
 │                       ├ [96]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -10680,7 +11074,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -10709,7 +11104,6 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-118380      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -10726,6 +11120,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -10788,7 +11183,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -10802,6 +11197,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
 │                       ├ [97]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
@@ -10810,7 +11207,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -10870,6 +11268,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -10909,6 +11317,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -10996,7 +11406,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -11008,11 +11418,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119079            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.88Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:34.13Z 
 │                       ├ [98]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
@@ -11020,7 +11432,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11050,7 +11463,6 @@
 │                       │       │                           ╰ V3Score : 8.1 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71199       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -11067,6 +11479,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -11129,7 +11542,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -11143,6 +11556,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
 │                       ├ [99]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
@@ -11151,7 +11566,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 8971370543c8752 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11180,7 +11596,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71200       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -11197,6 +11612,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -11259,7 +11675,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -11273,6 +11689,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
 │                       ├ [100] ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
@@ -11281,7 +11699,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11310,7 +11729,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107364      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -11327,6 +11745,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -11389,7 +11808,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -11402,6 +11821,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-107364            
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
 │                       ├ [101] ╭ VulnerabilityID : CVE-2026-107708 
@@ -11447,7 +11868,6 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
@@ -11527,7 +11947,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -11562,7 +11982,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11591,7 +12012,6 @@
 │                       │       │                           ╰ V3Score : 6.7 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107884      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -11608,6 +12028,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -11670,7 +12091,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -11684,6 +12105,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
 │                       ├ [103] ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
@@ -11692,7 +12115,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11720,7 +12144,6 @@
 │                       │       │                           ╰ V3Score : 4.2 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-111423      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -11737,6 +12160,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -11799,7 +12223,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -11813,6 +12237,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
 │                       ├ [104] ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
@@ -11821,7 +12247,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11867,6 +12294,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -11887,6 +12319,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -11930,15 +12363,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112314.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112314              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:30.767Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:28.117Z 
 │                       ├ [105] ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -11946,7 +12380,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -11992,6 +12427,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12012,6 +12452,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12055,15 +12496,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112315.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112315              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.46Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:29.907Z 
 │                       ├ [106] ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12071,7 +12513,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12116,6 +12559,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12136,6 +12584,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12179,15 +12628,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112316.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112316              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.773Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.207Z 
 │                       ├ [107] ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12195,7 +12645,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12241,6 +12692,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12261,6 +12717,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12304,15 +12761,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112317.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112317              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.04Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.503Z 
 │                       ├ [108] ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12320,7 +12778,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12367,6 +12826,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12387,6 +12851,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12430,15 +12895,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112318.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112318              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.793Z 
 │                       ├ [109] ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12446,7 +12912,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12493,6 +12960,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12513,6 +12985,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12556,15 +13029,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112319.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112319              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.553Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.083Z 
 │                       ├ [110] ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12572,7 +13046,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12620,6 +13095,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -12640,6 +13120,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -12683,15 +13164,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112320.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112320              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.38Z 
 │                       ├ [111] ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12699,7 +13181,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12757,6 +13240,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -12796,6 +13289,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -12883,7 +13378,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -12895,11 +13390,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112321            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.1Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.673Z 
 │                       ├ [112] ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -12907,7 +13404,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -12966,6 +13464,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -13005,6 +13513,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -13092,7 +13602,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -13104,11 +13614,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112322            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.363Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32Z 
 │                       ├ [113] ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -13116,7 +13628,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13177,6 +13690,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -13216,6 +13739,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -13303,7 +13828,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -13315,11 +13840,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112323            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.623Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32.3Z 
 │                       ├ [114] ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -13327,7 +13854,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13356,7 +13884,6 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-118380      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -13373,6 +13900,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -13435,7 +13963,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -13449,6 +13977,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
 │                       ├ [115] ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
@@ -13457,7 +13987,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13517,6 +14048,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -13556,6 +14097,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -13643,7 +14186,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -13655,11 +14198,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119079            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.88Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:34.13Z 
 │                       ├ [116] ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
@@ -13667,7 +14212,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13697,7 +14243,6 @@
 │                       │       │                           ╰ V3Score : 8.1 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71199       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -13714,6 +14259,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -13776,7 +14322,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -13790,6 +14336,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
 │                       ├ [117] ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
@@ -13798,7 +14346,8 @@
 │                       │       │                  │       distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : bb720597ac7990ef 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13827,7 +14376,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71200       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -13844,6 +14392,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -13906,7 +14455,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -13920,6 +14469,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
 │                       ├ [118] ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
@@ -13928,7 +14479,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -13957,7 +14509,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107364      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -13974,6 +14525,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -14036,7 +14588,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -14049,6 +14601,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-107364            
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
 │                       ├ [119] ╭ VulnerabilityID : CVE-2026-107708 
@@ -14094,7 +14648,6 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
@@ -14174,7 +14727,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -14209,7 +14762,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14238,7 +14792,6 @@
 │                       │       │                           ╰ V3Score : 6.7 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-107884      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -14255,6 +14808,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -14317,7 +14871,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -14331,6 +14885,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
 │                       ├ [121] ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
@@ -14339,7 +14895,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14367,7 +14924,6 @@
 │                       │       │                           ╰ V3Score : 4.2 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-111423      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -14384,6 +14940,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -14446,7 +15003,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -14460,6 +15017,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
 │                       ├ [122] ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
@@ -14468,7 +15027,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14514,6 +15074,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -14534,6 +15099,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -14577,15 +15143,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112314.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112314              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T11:17:30.767Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:28.117Z 
 │                       ├ [123] ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -14593,7 +15160,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14639,6 +15207,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -14659,6 +15232,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -14702,15 +15276,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112315.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112315              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.46Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:29.907Z 
 │                       ├ [124] ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -14718,7 +15293,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14763,6 +15339,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -14783,6 +15364,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -14826,15 +15408,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112316.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112316              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:20.773Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.207Z 
 │                       ├ [125] ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -14842,7 +15425,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -14888,6 +15472,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -14908,6 +15497,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -14951,15 +15541,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112317.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112317              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.04Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.503Z 
 │                       ├ [126] ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -14967,7 +15558,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15014,6 +15606,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -15034,6 +15631,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -15077,15 +15675,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112318.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112318              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:30.793Z 
 │                       ├ [127] ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15093,7 +15692,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15140,6 +15740,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -15160,6 +15765,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -15203,15 +15809,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112319.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112319              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.553Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.083Z 
 │                       ├ [128] ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15219,7 +15826,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15267,6 +15875,11 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109226             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109227             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99625              
@@ -15287,6 +15900,7 @@
 │                       │       │                  https://bugzilla.redhat.com/2479331                           
 │                       │       │                  https://bugzilla.redhat.com/2479394                           
 │                       │       │                  https://bugzilla.redhat.com/2479403                           
+│                       │       │                  https://bugzilla.redhat.com/2548262                           
 │                       │       │                  https://bugzilla.redhat.com/2548269                           
 │                       │       │                  https://bugzilla.redhat.com/2563453                           
 │                       │       │                  https://bugzilla.redhat.com/2563461                           
@@ -15330,15 +15944,16 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199 
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-112320.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99715.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-112320              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1                
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1                
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:21.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.38Z 
 │                       ├ [129] ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15346,7 +15961,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15404,6 +16020,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -15443,6 +16069,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -15530,7 +16158,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -15542,11 +16170,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112321            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.1Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:31.673Z 
 │                       ├ [130] ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15554,7 +16184,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15613,6 +16244,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -15652,6 +16293,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -15739,7 +16382,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -15751,11 +16394,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112322            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.363Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32Z 
 │                       ├ [131] ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15763,7 +16408,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -15824,6 +16470,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -15863,6 +16519,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -15950,7 +16608,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -15962,11 +16620,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112323            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.623Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:32.3Z 
 │                       ├ [132] ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -15974,7 +16634,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -16003,7 +16664,6 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-118380      
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -16020,6 +16680,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -16082,7 +16743,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -16096,6 +16757,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
 │                       ├ [133] ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
@@ -16104,7 +16767,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -16164,6 +16828,16 @@
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:109232           
 │                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109363           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109501           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109647           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110509           
+│                       │       │                                                                              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:110511           
+│                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:97811            
 │                       │       │                                                                              
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
@@ -16203,6 +16877,8 @@
 │                       │       │                  https://bugzilla.redhat.com/2479394                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2479403                         
+│                       │       │                                                                              
+│                       │       │                  https://bugzilla.redhat.com/2548262                         
 │                       │       │                                                                              
 │                       │       │                  https://bugzilla.redhat.com/2548269                         
 │                       │       │                                                                              
@@ -16290,7 +16966,7 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
@@ -16302,11 +16978,13 @@
 │                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9202-1              
 │                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9591-1              
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119079            
 │                       │       │                                                                              
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
-│                       │       ╰ LastModifiedDate: 2026-12-07T10:17:22.88Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T11:17:34.13Z 
 │                       ├ [134] ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
@@ -16314,7 +16992,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -16344,7 +17023,6 @@
 │                       │       │                           ╰ V3Score : 8.1 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71199       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -16361,6 +17039,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -16423,7 +17102,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -16437,6 +17116,8 @@
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
+│                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
 │                       ├ [135] ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
@@ -16445,7 +17126,8 @@
 │                       │       │                  │       amd64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : f85ff31b0704afe8 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.22.1-3ubuntu2.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
 │                       │       │                  │         6fe6705c0ae1cbf15f36d 
 │                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
@@ -16474,7 +17156,6 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ╰ References                                                                   
 │                       │                          ────────────────────────────────────────────────────────────
-│                       │                          https://access.redhat.com/errata/RHSA-2026:104755           
 │                       │                          https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │                          https://access.redhat.com/security/cve/CVE-2026-71200       
 │                       │                          https://bugzilla.redhat.com/2478440                         
@@ -16491,6 +17172,7 @@
 │                       │                          https://bugzilla.redhat.com/2479331                         
 │                       │                          https://bugzilla.redhat.com/2479394                         
 │                       │                          https://bugzilla.redhat.com/2479403                         
+│                       │                          https://bugzilla.redhat.com/2548262                         
 │                       │                          https://bugzilla.redhat.com/2548269                         
 │                       │                          https://bugzilla.redhat.com/2563453                         
 │                       │                          https://bugzilla.redhat.com/2563461                         
@@ -16553,7 +17235,7 @@
 │                       │                          9                                                           
 │                       │                          https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │                          0                                                           
-│                       │                          https://errata.almalinux.org/8/ALSA-2026-104755.html        
+│                       │                          https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │                                                                                      
 │                       │                          https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │                                                                                      
@@ -16566,6 +17248,8 @@
 │                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-71200             
 │                       │                                                                                      
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
+│                       │                                                                                      
+│                       │                          https://ubuntu.com/security/notices/USN-9591-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
 │                       ├ [136] ╭ VulnerabilityID : CVE-2026-76642 
@@ -17033,6 +17717,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -17148,12 +17833,13 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
 │                       ├ [141] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libnss-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libnss-systemd 
@@ -17275,6 +17961,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -17390,12 +18077,13 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
 │                       ├ [143] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libpam-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libpam-systemd 
@@ -18174,8 +18862,8 @@
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-90915.html           
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
@@ -18248,7 +18936,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -18322,7 +19010,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -18397,7 +19085,7 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html         
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
@@ -18475,7 +19163,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
@@ -18603,6 +19291,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -18718,12 +19407,13 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
 │                       ├ [158] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libsystemd-shared@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd-shared 
@@ -18845,6 +19535,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -18960,12 +19651,13 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
 │                       ├ [160] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libsystemd0@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd0 
@@ -19087,6 +19779,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -19202,12 +19895,13 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
 │                       ├ [162] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libudev1@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libudev1 
@@ -19849,7 +20543,71 @@
 │                       │       │                  rough-2.15.4-use-after-free-in-xmlvalidatepopelement        
 │                       │       ├ PublishedDate   : 2026-11-25T20:18:43.283Z 
 │                       │       ╰ LastModifiedDate: 2026-12-04T17:08:44.137Z 
-│                       ├ [171] ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [171] ╭ VulnerabilityID : CVE-2026-124851 
+│                       │       ├ PkgID           : libzstd1@1.5.7+dfsg-4 
+│                       │       ├ PkgName         : libzstd1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libzstd1@1.5.7%2Bdfsg-4?arch=amd64&di
+│                       │       │                  │       stro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 61c0cce615a1d203 
+│                       │       ├ InstalledVersion: 1.5.7+dfsg-4 
+│                       │       ├ FixedVersion    : 1.5.7+dfsg-4ubuntu0.1 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
+│                       │       │                  │         6fe6705c0ae1cbf15f36d 
+│                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
+│                       │       │                            8ba8c2b0af1c729c90861 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124851 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:1ed3edf8720fcab88a616c262cecd2c24c028759c757f6fb1178
+│                       │       │                   46b4c7af9778 
+│                       │       ├ Title           : zstd: Zstandard Information Disclosure via Uninitialized
+│                       │       │                   Buffer 
+│                       │       ├ Description     : An information disclosure vulnerability in Zstandard
+│                       │       │                   versions 1.5.1 through 1.5.7 allows specially crafted
+│                       │       │                   compressed data to expose the contents of an internal
+│                       │       │                   buffer through decompressed output. The buffer is 64 KiB in
+│                       │       │                    the default configuration and may contain uninitialized
+│                       │       │                   memory or literals from earlier decompressions performed
+│                       │       │                   using the same decompression context. An attacker who can
+│                       │       │                   submit compressed data and observe the resulting output can
+│                       │       │                    recover the buffer's contents. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-226
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 2 
+│                       │       │                  ├ azure      : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           H/A:H 
+│                       │       │                           ╰ V3Score : 7.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/24/1     
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109203           
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-124851      
+│                       │       │                  https://bugzilla.redhat.com/2576336                         
+│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-109203.html       
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-124851.html           
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-109203.html       
+│                       │       │                  https://lists.debian.org/debian-lts-announce/2026/11/msg0007
+│                       │       │                  3.html                                                      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124851            
+│                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9627-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124851            
+│                       │       │                                                                              
+│                       │       │                  https://www.facebook.com/security/advisories/cve-2026-124851
+│                       │       ├ PublishedDate   : 2026-11-24T00:17:28.767Z 
+│                       │       ╰ LastModifiedDate: 2026-11-30T15:17:15.763Z 
+│                       ├ [172] ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : locales@2.44-1ubuntu2.1 
 │                       │       ├ PkgName         : locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/locales@2.44-1ubuntu2.1?arch=all&dist
@@ -19906,7 +20664,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [172] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [173] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -20026,7 +20784,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [173] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [174] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -20137,7 +20895,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [174] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [175] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -20190,7 +20948,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [175] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [176] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -20297,7 +21055,70 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [176] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [177] ╭ VulnerabilityID : CVE-2026-135901 
+│                       │       ├ PkgID           : login.defs@1:4.19.3-2ubuntu2 
+│                       │       ├ PkgName         : login.defs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login.defs@4.19.3-2ubuntu2?arch=all&d
+│                       │       │                  │       istro=ubuntu-26.10&epoch=1 
+│                       │       │                  ╰ UID : a9f7b5ed6b29e142 
+│                       │       ├ InstalledVersion: 1:4.19.3-2ubuntu2 
+│                       │       ├ FixedVersion    : 1:4.19.3-2ubuntu2.1 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
+│                       │       │                  │         6fe6705c0ae1cbf15f36d 
+│                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
+│                       │       │                            8ba8c2b0af1c729c90861 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-135901 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:1c6c7ff1aabb8f81bdf2bb300d32c559c56eaf36971a34475783
+│                       │       │                   690979bda97b 
+│                       │       ├ Title           : shadow-utils: shadow-utils: newgidmap and newuidmap
+│                       │       │                   improperly validate file descriptor location, allowing
+│                       │       │                   local file corruption via bind mount 
+│                       │       ├ Description     : A flaw was found in shadow-utils. The newgidmap and
+│                       │       │                   newuidmap utilities validate that a caller-supplied file
+│                       │       │                   descriptor refers to a directory on the /proc filesystem by
+│                       │       │                    comparing device numbers, then open a file by name
+│                       │       │                   relative to that directory to write privileged group/user
+│                       │       │                   ID mapping data. A local, unprivileged user can use Linux
+│                       │       │                   user and mount namespaces to bind-mount an attacker-chosen
+│                       │       │                   file over the expected path, defeating the device-number
+│                       │       │                   check and causing the helper to overwrite the first five
+│                       │       │                   bytes of the attacker-chosen file with fixed content. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                 
+│                       │       │                  ──────
+│                       │       │                  CWE-59
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:L 
+│                       │       │                           ╰ V3Score : 4.4 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/24/16    
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/24/19    
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/25/4     
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:103799           
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-135901      
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2583156         
+│                       │       │                  https://gist.github.com/DicksonWu654/cdad661068d6a50da475aac
+│                       │       │                  57a9f07f2                                                   
+│                       │       │                  https://github.com/shadow-maint/shadow/releases/tag/4.20.4  
+│                       │       │                                                                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-135901            
+│                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9684-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-135901            
+│                       │       │                                                                              
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/22/12   
+│                       │       ├ PublishedDate   : 2026-12-01T15:17:50.907Z 
+│                       │       ╰ LastModifiedDate: 2026-12-02T06:17:26.45Z 
+│                       ├ [178] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : login.defs@1:4.19.3-2ubuntu2 
 │                       │       ├ PkgName         : login.defs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login.defs@4.19.3-2ubuntu2?arch=all&d
@@ -20344,7 +21165,6 @@
 │                       │       │                           ╰ V3Score : 3.6 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20145            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2025:20559            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2024-56433       
 │                       │       │                  https://bugzilla.redhat.com/2334165                         
@@ -20355,7 +21175,7 @@
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-5643
 │                       │       │                  3                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2025-20145.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2025-20559.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2025:20559               
 │                       │       │                                                                              
@@ -20374,7 +21194,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-56433             
 │                       │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [177] ╭ VulnerabilityID : CVE-2026-10037 
+│                       ├ [179] ╭ VulnerabilityID : CVE-2026-10037 
 │                       │       ├ PkgID           : mailcap@3.77ubuntu1 
 │                       │       ├ PkgName         : mailcap 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mailcap@3.77ubuntu1?arch=all&distro=u
@@ -20425,7 +21245,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-10037             
 │                       │       ├ PublishedDate   : 2026-07-08T22:17:12.5Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                       ├ [178] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [180] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -20545,7 +21365,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [179] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [181] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -20656,7 +21476,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [180] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [182] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -20709,7 +21529,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [181] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [183] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -20816,7 +21636,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [182] ╭ VulnerabilityID : CVE-2026-120667 
+│                       ├ [184] ╭ VulnerabilityID : CVE-2026-120667 
 │                       │       ├ PkgID           : openssl@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dis
@@ -20908,7 +21728,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120667            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [183] ╭ VulnerabilityID : CVE-2026-123780 
+│                       ├ [185] ╭ VulnerabilityID : CVE-2026-123780 
 │                       │       ├ PkgID           : openssl@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dis
@@ -21019,7 +21839,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-123780            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [184] ╭ VulnerabilityID : CVE-2026-120667 
+│                       ├ [186] ╭ VulnerabilityID : CVE-2026-120667 
 │                       │       ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl-provider-legacy 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu
@@ -21111,7 +21931,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120667            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [185] ╭ VulnerabilityID : CVE-2026-123780 
+│                       ├ [187] ╭ VulnerabilityID : CVE-2026-123780 
 │                       │       ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl-provider-legacy 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu
@@ -21222,7 +22042,70 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-123780            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [186] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [188] ╭ VulnerabilityID : CVE-2026-135901 
+│                       │       ├ PkgID           : passwd@1:4.19.3-2ubuntu2 
+│                       │       ├ PkgName         : passwd 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/passwd@4.19.3-2ubuntu2?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10&epoch=1 
+│                       │       │                  ╰ UID : 3cc7b67bb18a92e8 
+│                       │       ├ InstalledVersion: 1:4.19.3-2ubuntu2 
+│                       │       ├ FixedVersion    : 1:4.19.3-2ubuntu2.1 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:ec47b0ec98a34203a2aa0cfb651a425acb1f7341c4c
+│                       │       │                  │         6fe6705c0ae1cbf15f36d 
+│                       │       │                  ╰ DiffID: sha256:04d33eb2d813ab97fe007debf807b42b0e810196821
+│                       │       │                            8ba8c2b0af1c729c90861 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-135901 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0304f9e6080fe6a58a7eac599278d5e070ec08a4d267d8bada53
+│                       │       │                   8fd531a67a32 
+│                       │       ├ Title           : shadow-utils: shadow-utils: newgidmap and newuidmap
+│                       │       │                   improperly validate file descriptor location, allowing
+│                       │       │                   local file corruption via bind mount 
+│                       │       ├ Description     : A flaw was found in shadow-utils. The newgidmap and
+│                       │       │                   newuidmap utilities validate that a caller-supplied file
+│                       │       │                   descriptor refers to a directory on the /proc filesystem by
+│                       │       │                    comparing device numbers, then open a file by name
+│                       │       │                   relative to that directory to write privileged group/user
+│                       │       │                   ID mapping data. A local, unprivileged user can use Linux
+│                       │       │                   user and mount namespaces to bind-mount an attacker-chosen
+│                       │       │                   file over the expected path, defeating the device-number
+│                       │       │                   check and causing the helper to overwrite the first five
+│                       │       │                   bytes of the attacker-chosen file with fixed content. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                 
+│                       │       │                  ──────
+│                       │       │                  CWE-59
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:L 
+│                       │       │                           ╰ V3Score : 4.4 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/24/16    
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/24/19    
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/11/25/4     
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:103799           
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-135901      
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2583156         
+│                       │       │                  https://gist.github.com/DicksonWu654/cdad661068d6a50da475aac
+│                       │       │                  57a9f07f2                                                   
+│                       │       │                  https://github.com/shadow-maint/shadow/releases/tag/4.20.4  
+│                       │       │                                                                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-135901            
+│                       │       │                                                                              
+│                       │       │                  https://ubuntu.com/security/notices/USN-9684-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-135901            
+│                       │       │                                                                              
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/22/12   
+│                       │       ├ PublishedDate   : 2026-12-01T15:17:50.907Z 
+│                       │       ╰ LastModifiedDate: 2026-12-02T06:17:26.45Z 
+│                       ├ [189] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : passwd@1:4.19.3-2ubuntu2 
 │                       │       ├ PkgName         : passwd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/passwd@4.19.3-2ubuntu2?arch=amd64&dis
@@ -21269,7 +22152,6 @@
 │                       │       │                           ╰ V3Score : 3.6 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20145            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2025:20559            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2024-56433       
 │                       │       │                  https://bugzilla.redhat.com/2334165                         
@@ -21280,7 +22162,7 @@
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-5643
 │                       │       │                  3                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2025-20145.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2025-20559.html         
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2025:20559               
 │                       │       │                                                                              
@@ -21299,7 +22181,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-56433             
 │                       │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [187] ╭ VulnerabilityID : CVE-2026-15534 
+│                       ├ [190] ╭ VulnerabilityID : CVE-2026-15534 
 │                       │       ├ PkgID           : perl@5.42.3-1ubuntu0.1 
 │                       │       ├ PkgName         : perl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.42.3-1ubuntu0.1?arch=amd64&dis
@@ -21369,7 +22251,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [188] ╭ VulnerabilityID : CVE-2026-15534 
+│                       ├ [191] ╭ VulnerabilityID : CVE-2026-15534 
 │                       │       ├ PkgID           : perl-base@5.42.3-1ubuntu0.1 
 │                       │       ├ PkgName         : perl-base 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.42.3-1ubuntu0.1?arch=amd6
@@ -21439,7 +22321,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [189] ╭ VulnerabilityID : CVE-2026-15534 
+│                       ├ [192] ╭ VulnerabilityID : CVE-2026-15534 
 │                       │       ├ PkgID           : perl-modules-5.42@5.42.3-1ubuntu0.1 
 │                       │       ├ PkgName         : perl-modules-5.42 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.42@5.42.3-1ubuntu0.1?a
@@ -21509,7 +22391,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [190] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [193] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -21583,6 +22465,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -21698,13 +22581,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [191] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [194] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -21751,7 +22635,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [192] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [195] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -21825,6 +22709,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -21940,13 +22825,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [193] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [196] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -21993,7 +22879,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [194] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [197] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -22067,6 +22953,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -22182,13 +23069,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [195] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [198] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -22235,7 +23123,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [196] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [199] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -22309,6 +23197,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -22424,13 +23313,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [197] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [200] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -22477,7 +23367,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [198] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [201] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -22551,6 +23441,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -22666,13 +23557,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [199] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [202] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -22719,7 +23611,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [200] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [203] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -22793,6 +23685,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:102168             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104032             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:104044             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:109533             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-121876        
 │                       │       │                  https://bugzilla.redhat.com/2507051                           
 │                       │       │                  https://bugzilla.redhat.com/2507085                           
@@ -22908,13 +23801,14 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
 │                       │       │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:102168                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-307271                  
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-102168.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
-│                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [201] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ╰ LastModifiedDate: 2026-12-08T04:17:43.97Z 
+│                       ├ [204] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -22961,7 +23855,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [202] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [205] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -23021,7 +23915,6 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-18477        
-│                       │       │                  https://bugzilla.redhat.com/2379592                          
 │                       │       │                  https://bugzilla.redhat.com/2455360                          
 │                       │       │                  https://bugzilla.redhat.com/2509735                          
 │                       │       │                  https://bugzilla.redhat.com/2509843                          
@@ -23032,7 +23925,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-18477.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
@@ -23040,7 +23933,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ├ [203] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [206] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -23095,7 +23988,6 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-18508        
-│                       │       │                  https://bugzilla.redhat.com/2379592                          
 │                       │       │                  https://bugzilla.redhat.com/2455360                          
 │                       │       │                  https://bugzilla.redhat.com/2509735                          
 │                       │       │                  https://bugzilla.redhat.com/2509843                          
@@ -23106,7 +23998,7 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │       │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-18508.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
@@ -23114,7 +24006,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                       ├ [204] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [207] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -23234,7 +24126,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [205] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [208] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -23345,7 +24237,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [206] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [209] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -23398,7 +24290,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [207] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [210] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -23505,7 +24397,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [208] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [211] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim@9.2.0858-1ubuntu2?arch=amd64&dist
@@ -23561,7 +24453,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [209] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [212] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-common@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-common@9.2.0858-1ubuntu2?arch=all
@@ -23617,7 +24509,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [210] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [213] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-runtime@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-runtime 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-runtime@9.2.0858-1ubuntu2?arch=al
@@ -23673,7 +24565,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [211] ╭ VulnerabilityID : CVE-2021-31879 
+│                       ├ [214] ╭ VulnerabilityID : CVE-2021-31879 
 │                       │       ├ PkgID           : wget@1.25.0-3ubuntu1 
 │                       │       ├ PkgName         : wget 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-3ubuntu1?arch=amd64&distr
@@ -23732,7 +24624,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2021-31879             
 │                       │       ├ PublishedDate   : 2021-04-29T05:15:08.707Z 
 │                       │       ╰ LastModifiedDate: 2026-10-08T21:17:35.39Z 
-│                       ╰ [212] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ╰ [215] ╭ VulnerabilityID : CVE-2026-134832 
 │                               ├ PkgID           : xxd@2:9.2.0858-1ubuntu2 
 │                               ├ PkgName         : xxd 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/xxd@9.2.0858-1ubuntu2?arch=amd64&dist
@@ -23847,7 +24739,6 @@
                               ├ References                                                                    
                               │                  ─────────────────────────────────────────────────────────────
                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                              │                  https://access.redhat.com/errata/RHSA-2026:102592            
                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                               │                  https://bugzilla.redhat.com/2571442                          
                               │                  https://bugzilla.redhat.com/2571443                          
@@ -23886,7 +24777,7 @@
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                              │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
+                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
                               │                  https://go.dev/cl/862185                                     
                               │                  https://go.dev/issue/82563                                   

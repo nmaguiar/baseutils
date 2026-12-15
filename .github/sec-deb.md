@@ -12294,7 +12294,7 @@
                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
                         │     │                  https://go.dev/cl/851666                                 
                         │     │                  https://go.dev/cl/851765                                 
-                        │     │                  https://go.dev/cl/868821                                 
+                        │     │                  https://linux.oracle.com/cve/CVE-2026-76642.html         
                         │     │                  https://go.dev/cl/868822                                 
                         │     │                  https://go.dev/issue/82374                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI

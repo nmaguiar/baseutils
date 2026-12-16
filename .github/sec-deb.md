@@ -9766,7 +9766,118 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [108] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [108] ╭ VulnerabilityID : CVE-2026-149763 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 75086ce2f8f76af1 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:29cefd7d67ca6fec50fe026ec527a4655ed2eb74c01
+│                       │       │                  │         f7e5ca7007701c209a23b 
+│                       │       │                  ╰ DiffID: sha256:23328b7c0f170e67a0df4c9b594dac7033484ecd16d
+│                       │       │                            e7d30ed89bfd958d831da 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-149763 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:96b76f9844c5d41c9370c04d9ab7425fc2830106ac91fb2e2a38
+│                       │       │                   d52b072165dd 
+│                       │       ├ Title           : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulner ... 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server
+│                       │       │                   via a RestartMessage. Attackers can obtain a log_id,
+│                       │       │                   reconnect with a RestartMessage and ExitMessage to trigger
+│                       │       │                   do_syslog_sudo() NULL dereferences, dropping sessions and
+│                       │       │                   blocking sudo clients. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-476
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References       ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       ├ PublishedDate   : 2026-12-10T19:21:45.38Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T17:16:44.043Z 
+│                       ├ [109] ╭ VulnerabilityID : CVE-2026-150135 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 75086ce2f8f76af1 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:29cefd7d67ca6fec50fe026ec527a4655ed2eb74c01
+│                       │       │                  │         f7e5ca7007701c209a23b 
+│                       │       │                  ╰ DiffID: sha256:23328b7c0f170e67a0df4c9b594dac7033484ecd16d
+│                       │       │                            e7d30ed89bfd958d831da 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-150135 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:243a0d3df59a3c744271569d1650a4fb6d1f08cf9d1d64a4f143
+│                       │       │                   496555be15bd 
+│                       │       ├ Title           : sudo: sudo: Denial of Service via NULL pointer dereference
+│                       │       │                   in sudo_logsrvd 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server.
+│                       │       │                   Attackers can send an AlertMessage followed by two
+│                       │       │                   AcceptMessages, or an AcceptMessage and RejectMessage, on
+│                       │       │                   one connection to trigger strdup on a NULL iolog_path,
+│                       │       │                   stopping central sudo log collection. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-476
+│                       │       ├ VendorSeverity   ╭ redhat: 3 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 7.5 
+│                       │       ├ References                                                                    
+│                       │       │                  ─────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-150135       
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd.c#L611-L627                                           
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L211-L214                                     
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L276-L278                                     
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L547-L548                                     
+│                       │       │                  https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2e
+│                       │       │                  cd9500f35965fa09e8defa3                                      
+│                       │       │                  https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2e
+│                       │       │                  cd9500f35965fa09e8defa3%20%28main%29                         
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-150135             
+│                       │       │                                                                               
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-150135             
+│                       │       │                                                                               
+│                       │       │                  https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-1
+│                       │       │                  7p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+│                       │       ├ PublishedDate   : 2026-12-11T17:20:48.707Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T20:28:11.37Z 
+│                       ├ [110] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -9972,7 +10083,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [109] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [111] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -10019,7 +10130,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [110] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [112] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -10225,7 +10336,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [111] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [113] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -10272,7 +10383,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [112] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [114] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -10478,7 +10589,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [113] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [115] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -10525,7 +10636,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [114] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [116] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -10731,7 +10842,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [115] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [117] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -10778,7 +10889,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [116] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [118] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -10984,7 +11095,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [117] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [119] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -11031,7 +11142,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [118] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [120] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -11237,7 +11348,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [119] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [121] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -11284,7 +11395,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [120] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [122] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -11365,7 +11476,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ├ [121] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [123] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -11441,7 +11552,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                       ├ [122] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [124] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -11562,7 +11673,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [123] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [125] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -11674,7 +11785,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [124] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [126] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -11727,7 +11838,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [125] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [127] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -11835,7 +11946,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [126] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [128] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim@9.2.0858-1ubuntu2?arch=amd64&dist
@@ -11899,7 +12010,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [127] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [129] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-common@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-common@9.2.0858-1ubuntu2?arch=all
@@ -11963,7 +12074,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [128] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [130] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-runtime@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-runtime 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-runtime@9.2.0858-1ubuntu2?arch=al
@@ -12027,7 +12138,7 @@
 │                       │       │                  .1352-tagsecure-bypass-via-escaped-url-in-tags-file         
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [129] ╭ VulnerabilityID : CVE-2021-31879 
+│                       ├ [131] ╭ VulnerabilityID : CVE-2021-31879 
 │                       │       ├ PkgID           : wget@1.25.0-3ubuntu1 
 │                       │       ├ PkgName         : wget 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-3ubuntu1?arch=amd64&distr
@@ -12086,7 +12197,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2021-31879             
 │                       │       ├ PublishedDate   : 2021-04-29T05:15:08.707Z 
 │                       │       ╰ LastModifiedDate: 2026-10-08T21:17:35.39Z 
-│                       ╰ [130] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ╰ [132] ╭ VulnerabilityID : CVE-2026-134832 
 │                               ├ PkgID           : xxd@2:9.2.0858-1ubuntu2 
 │                               ├ PkgName         : xxd 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/xxd@9.2.0858-1ubuntu2?arch=amd64&dist
@@ -12294,7 +12405,7 @@
                         │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
                         │     │                  https://go.dev/cl/851666                                 
                         │     │                  https://go.dev/cl/851765                                 
-                        │     │                  https://linux.oracle.com/cve/CVE-2026-76642.html         
+                        │     │                  https://go.dev/cl/868821                                 
                         │     │                  https://go.dev/cl/868822                                 
                         │     │                  https://go.dev/issue/82374                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
@@ -12457,7 +12568,7 @@
                         ╰ [6] ╭ VulnerabilityID : CVE-2026-97053 
                               ├ VendorIDs                    
                               │                  ────────────
-                              │                  GO-2026-7049
+                              │                  CWE-59      
                               ├ PkgID           : stdlib@v1.27.3 
                               ├ PkgName         : stdlib 
                               ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.27.3 

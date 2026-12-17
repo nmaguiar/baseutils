@@ -3,6 +3,84 @@
   Type: alpine
   Packages: []
   Vulnerabilities:
+  - VulnerabilityID: CVE-2026-38753
+    PkgID: busybox@1.38.0-r9
+    PkgName: busybox
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.0
+      UID: 4192c7a8c91e27a8
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r10
+    Status: fixed
+    Layer:
+      Digest: sha256:4c77fec9e1e730b28a705db486297077ff068bed200fe1572ae092c7d52586f6
+      DiffID: sha256:9a31867c24c76d32554915ab9b7828a125cea2a23ff9bfbbb4f3e8c391e20852
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:e7780aa227d9e321e9c393760591976d06a55e9eef3675f7d3d5aa16dbcc1ae5
+    Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
+    Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - http://busybox.com
+    - https://access.redhat.com/security/cve/CVE-2026-38753
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092352.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38753
+    - https://www.cve.org/CVERecord?id=CVE-2026-38753
+    PublishedDate: '2026-07-15T21:16:36.677Z'
+    LastModifiedDate: '2026-07-20T16:16:58.763Z'
+  - VulnerabilityID: CVE-2026-38753
+    PkgID: busybox-binsh@1.38.0-r9
+    PkgName: busybox-binsh
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.0
+      UID: 48629a8347323c3e
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r10
+    Status: fixed
+    Layer:
+      Digest: sha256:4c77fec9e1e730b28a705db486297077ff068bed200fe1572ae092c7d52586f6
+      DiffID: sha256:9a31867c24c76d32554915ab9b7828a125cea2a23ff9bfbbb4f3e8c391e20852
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:6678b9f123990c63156f1eae802f77b17f3871a4d407ccf5f894bb665580fcf8
+    Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
+    Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - http://busybox.com
+    - https://access.redhat.com/security/cve/CVE-2026-38753
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092352.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38753
+    - https://www.cve.org/CVERecord?id=CVE-2026-38753
+    PublishedDate: '2026-07-15T21:16:36.677Z'
+    LastModifiedDate: '2026-07-20T16:16:58.763Z'
   - VulnerabilityID: CVE-2026-111480
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -793,6 +871,45 @@
     - https://curl.se/docs/CVE-2026-125701.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
     - https://www.cve.org/CVERecord?id=CVE-2026-125701
+  - VulnerabilityID: CVE-2026-38753
+    PkgID: ssl_client@1.38.0-r9
+    PkgName: ssl_client
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.0
+      UID: ec82c431ba667847
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r10
+    Status: fixed
+    Layer:
+      Digest: sha256:4c77fec9e1e730b28a705db486297077ff068bed200fe1572ae092c7d52586f6
+      DiffID: sha256:9a31867c24c76d32554915ab9b7828a125cea2a23ff9bfbbb4f3e8c391e20852
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:af0c87972985d6d861aeac2b60e397b0ae77327c7b1dba231091641a92d01272
+    Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
+    Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - http://busybox.com
+    - https://access.redhat.com/security/cve/CVE-2026-38753
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092352.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38753
+    - https://www.cve.org/CVERecord?id=CVE-2026-38753
+    PublishedDate: '2026-07-15T21:16:36.677Z'
+    LastModifiedDate: '2026-07-20T16:16:58.763Z'
 - Target: Java
   Class: lang-pkgs
   Type: jar

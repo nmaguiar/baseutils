@@ -17,18 +17,18 @@
                               │                  ╰ UID : fb75cc968ac3dc0d 
                               ├ InstalledVersion: 0.13.0 
                               ├ Status          : affected 
-                              ├ Layer            ╭ Digest: sha256:6904bffd832406a88dadc1f44dc5da04bda6988bf4b85
-                              │                  │         7d08de96c7305f94da3 
-                              │                  ╰ DiffID: sha256:f12ddaecbb468978a2e37fbe91b149d5ce85f529fd29e
-                              │                            f66c4355b709a325ee2 
+                              ├ Layer            ╭ Digest: sha256:576165022530c706f4bdb83326ce74edff1713a7f180d
+                              │                  │         a04564d1fc11f8ece94 
+                              │                  ╰ DiffID: sha256:771a1f7814be11e1e4f1badd128584b93e61e18bb4f08
+                              │                            88ff8a9073c11ef0188 
                               ├ SeveritySource  : ghsa 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142242 
                               ├ DataSource       ╭ ID  : ghsa 
                               │                  ├ Name: GitHub Security Advisory Maven 
                               │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
                               │                          osystem%3Amaven 
-                              ├ Fingerprint     : sha256:20c1c74273939c7d9fe7022aec9a7a99c9278a7c06790fc18da692
-                              │                   23a468bb17 
+                              ├ Fingerprint     : sha256:478692f3f25fc8d55cde973d98778a135316b11a21ed273646c712
+                              │                   e986262795 
                               ├ Title           : JWT vulnerable to memory exhaustion through unbounded JWE
                               │                   decompression 
                               ├ Description     : JJWT through 0.13.0 contains an unbounded decompression
